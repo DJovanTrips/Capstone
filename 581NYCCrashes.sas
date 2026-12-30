@@ -258,7 +258,7 @@ run;
 proc corr data=MIS543.NYCCRASH pearson nosimple noprob plots=none;
 	var NUMBER_OF_PERSONS_KILLED;
 	with CRASH_TIME LATITUDE LONGITUDE DrivAtt Alch Foll PassDis Glare Ill Drow 
-		Speed Cons Back Baack Lane Yield OtherVeh Meds PhysDis OvVeh DrivInexp 
+		Speed Cons Back Lane Yield OtherVeh Meds PhysDis OvVeh DrivInexp 
 		Outside UniVeh Steer Tire Turn UnLane Unspec;
 run;
 
